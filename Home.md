@@ -1,1 +1,1 @@
-Welcome to the BKSC wiki!
+ぼくのかんがえたさいきょうCPU
