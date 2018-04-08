@@ -41,8 +41,7 @@ B1/B2 ビット演算命令
 L1/L2 論理演算命令  
 M1/M2 メモリ操作命令  
 S2 レーン操作命令  
-R2 Reserved  
-L3/M3 Reserved  
+R2/L3/M3 Reserved  
 
 dddddd 演算結果を格納するレジスタ番号の指定 Rd  
 cccccc 即値の要素 6bit  
