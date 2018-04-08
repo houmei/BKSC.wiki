@@ -19,22 +19,22 @@
 即値 C ::= { 11_cccccc }+  
 レジスタ R ::= 10_rrrrrr  
 
-J1 := 00_00_ffff  
-A1 := 00_01_0aaa  
-B1 := 00_01_1bbb  
-L1 := 00_10_llll  
-M1 := 00_11_mmmm  
+J1 ::= 00_00_ffff  
+A1 ::= 00_01_0aaa  
+B1 ::= 00_01_1bbb  
+L1 ::= 00_10_llll  
+M1 ::= 00_11_mmmm  
 
-J2 := 010_0_ffff 10_dddddd  
-A2 := 010_0_0aaa 11_dddddd  
-B2 := 010_0_1bbb 11_dddddd  
-L2 := 010_1_llll 10_dddddd  
-M2 := 010_1_mmmm 11_dddddd  
-S2 := 011_0_ssss 10_dddddd  
-R2 := 011_0_xxxx 11_dddddd  
+J2 ::= 010_0_ffff 10_dddddd  
+A2 ::= 010_0_0aaa 11_dddddd  
+B2 ::= 010_0_1bbb 11_dddddd  
+L2 ::= 010_1_llll 10_dddddd  
+M2 ::= 010_1_mmmm 11_dddddd  
+S2 ::= 011_0_ssss 10_dddddd  
+R2 ::= 011_0_xxxx 11_dddddd  
 
-L3 := 011_1_xxxx 10_dddddd 1_xxxxxxx  
-M3 := 011_1_xxxx 11_dddddd 1_xxxxxxx  
+L3 ::= 011_1_xxxx 10_dddddd 1_xxxxxxx  
+M3 ::= 011_1_xxxx 11_dddddd 1_xxxxxxx  
 
 
 J1/J2 分岐命令  
@@ -62,8 +62,9 @@ x Reserved
 
 　分岐命令は直前に実行した命令の状態(Rf)を参照、またはオペランド内で指定された2つのレジスタの値を比較し、分岐条件により分岐/非分岐を判断してプログラムの流れを制御する。相対分岐の基準は次命令アドレス。サブルーチンコールでは、サブルーチンの入口で戻るべきアドレスが渡されるので、それを保存してサブルーチン終了時にレジスタ指定の分岐で戻る。
 
-J1 := 0000ffff  
-J2 := 0100ffff 10dddddd  
+Jn ::= { J1 | J2 }
+J1 ::= 0000ffff  
+J2 ::= 0100ffff 10dddddd  
 
 - Jn オペランドなし / 1命令スキップ  
 - Jn C / 相対分岐C  
@@ -94,7 +95,7 @@ J2 := 0100ffff 10dddddd
 
 
 ### オペランド  
-オペランド OP ::= {C R+ [C]|R+ [C]|C}   
+オペランド OP ::= { C | C R [R] [R] [C] | R [R] [R] [C] }   
 即値 C ::= {11_cccccc}+  
 レジスタ R ::= 10_rrrrrr
 
