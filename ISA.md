@@ -8,6 +8,6 @@
 
 ## 基本フォーマット
 
-命令列 Stream := {CO|CO OP}*
-オペコード CO := {CO1|CO2|CO3}
-オペランド OP := {C|R|RR|RC|RRC|CR|CRR|CRC|CRRC}
+命令列 Stream := {CO|CO OP}*  
+オペコード CO := {CO1|CO2|CO3}  
+オペランド OP := {C|R|RR|RC|RRC|CR|CRR|CRC|CRRC}  
