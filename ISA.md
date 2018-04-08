@@ -15,7 +15,7 @@
 1バイト命令 CO1 ::= { J1 | A1 | B1 | L1 | M1 }  
 2バイト命令 CO2 ::= { J2 | A2 | B2 | L2 | M2 | S2 | R2 }  
 3バイト命令 CO3 ::= { L3 | M3 }  
-オペランド OP ::= { C [Ra] [Rb] [Rc] [C] | Ra [Rb] [Rc] [C] }  
+オペランド OP ::= { C | C Ra [Rb] [Rc] [C] | Ra [Rb] [Rc] [C] }  
 即値 C ::= { 11_cccccc }+  
 レジスタ R ::= 10_rrrrrr
 
@@ -68,13 +68,13 @@ J2 := 0100ffff 10dddddd
 - Jn オペランドなし / 1命令スキップ  
 - Jn C / 相対分岐C  
 - Jn Ra / Raが示す番地へ分岐  
-- Jn RaRb / Rb-Raの結果を判定し1命令スキップ  
-- Jn RaRbC / Rb-Raの結果を判定しCへ相対分岐  
-- Jn RaRbRc / Rb-Raの結果を判定しRcが示す番地へ分岐  
+- Jn Ra,Rb / Rb-Raの結果を判定し1命令スキップ  
+- Jn Ra,Rb,C / Rb-Raの結果を判定しCへ相対分岐  
+- Jn Ra,Rb,Rc / Rb-Raの結果を判定しRcが示す番地へ分岐  
 
 トラップ動作  
-- Jn mR / mはトラップ番号のトラップハンドラ　条件によりトラップ発生  
-- Jn mRR / Rb-Raの結果を判定しトラップ  
+- Jn C,Ra / Cはトラップ番号のトラップハンドラ　条件によりトラップ発生  
+- Jn C,Ra,Rb / Rb-Raの結果を判定しトラップ  
 
 実行結果  
 　Rd:次命令アドレス
