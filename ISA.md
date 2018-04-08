@@ -10,14 +10,14 @@
 
 ## 基本フォーマット
 
-命令列 Stream ::= { CO |CO OP }+  
+命令列 Stream ::= { CO | CO OP }+  
 オペコード CO ::= { CO1 | CO2 | CO3 }  
 1バイト命令 CO1 ::= { J1 | A1 | B1 | L1 | M1 }  
 2バイト命令 CO2 ::= { J2 | A2 | B2 | L2 | M2 | S2 | R2 }  
 3バイト命令 CO3 ::= { L3 | M3 }  
-オペランド OP ::= { C | C Ra [Rb] [Rc] [C] | Ra [Rb] [Rc] [C] }  
+オペランド OP ::= { C | C R [R] [R] [C] | R [R] [R] [C] }  
 即値 C ::= { 11_cccccc }+  
-レジスタ R ::= 10_rrrrrr
+レジスタ R ::= 10_rrrrrr  
 
 J1 := 00_00_ffff  
 A1 := 00_01_0aaa  
