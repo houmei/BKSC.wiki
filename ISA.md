@@ -10,26 +10,50 @@
 
 命令列 Stream ::= {CO|CO OP}+  
 オペコード CO ::= {CO1|CO2|CO3}  
-1バイト命令 CO1 ::= {J1|A1|L1|M1}  
-2バイト命令 CO2 ::= {J2|A2|L2|M2|S2|R2}  
+1バイト命令 CO1 ::= {J1|A1|B1|L1|M1}  
+2バイト命令 CO2 ::= {J2|A2|B2|L2|M2|S2|R2}  
 3バイト命令 CO3 ::= {L3|M3}  
 オペランド OP ::= {C R+ [C]|R+ [C]|C}  
 即値 C ::= {11_cccccc}+  
 レジスタ R ::= 10_rrrrrr
 
+J1 := 00_00_ffff  
+A1 := 00_01_0aaa  
+B1 := 00_01_1bbb  
+L1 := 00_10_llll  
+M1 := 00_11_mmmm  
+
+J2 := 010_0_ffff 10_dddddd  
+A2 := 010_0_0aaa 11_dddddd  
+B2 := 010_0_1bbb 11_dddddd  
+L2 := 010_1_llll 10_dddddd  
+M2 := 010_1_mmmm 11_dddddd  
+S2 := 011_0_ssss 10_dddddd  
+R2 := 011_0_xxxx 11_dddddd  
+
+L3 := 011_1_xxxx 10_dddddd 1_xxxxxxx  
+M3 := 011_1_xxxx 11_dddddd 1_xxxxxxx  
+
+
 J1/J2 分岐命令  
 A1/A2 算術演算命令  
+B1/B2 ビット演算命令  
 L1/L2 論理演算命令  
 M1/M2 メモリ操作命令  
-S2 *  
-R2 *  
+S2 レーン操作命令  
+R2 Reserved  
 L3/M3 Reserved  
 
 dddddd 演算結果を格納するレジスタ番号の指定 Rd  
 cccccc 即値の要素 6bit  
 rrrrrr レジスタ番号の指定 Ra/Rb/Rc  
-cond[3:0] 分岐条件  
-log[3:0] 論理演算  
+ffff 分岐条件  
+llll 論理演算の種類  
+aaa 算術演算の種類  
+bbb ビット操作の種類  
+mmmm メモリ操作時のアクセス幅  
+ssss SIMD操作  
+x Reserved  
 
 ### オペコード
 
