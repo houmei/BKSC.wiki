@@ -104,13 +104,15 @@ s : 方向 1 ストア 0 ロード
 
 - Mn オペランドなし / バリア命令など  
 - Mn C / 絶対アドレス指定  
-- Mn Ra+C / レジスタ＋即値  
-- Mn Ra+Rb / レジスタ＋レジスタ  
-- Mn Ra+Rb+C / レジスタ＋レジスタ＋即値  
+- Mn [e],Ra,C / レジスタ＋即値  
+- Mn [e],Ra,Rb / レジスタa＋レジスタb  
+- Mn [e],Ra,Rb,C / レジスタa＋レジスタb 即値でレジスタaのPost Increment/ Pre Decrement  
+
+[e]は即値でエンディアンスワップ指定。省略可  
 
 実行結果  
-ロード命令 Rd:メモリから読み出した値 Re:無効 Rf:無効  
-ストア命令 Rd:無効 Re:無効 Rf:無効  
+ロード命令 Rd:メモリから読み出した値 Re:Effective Address Rf:無効  
+ストア命令 Rd:無効 Re:Effective Address Rf:無効  
 
 
 ### オペランド  
