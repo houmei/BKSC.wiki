@@ -37,7 +37,7 @@ L3 ::= 011_1_xxxx 10_dddddd 1_xxxxxxx
 M3 ::= 011_1_xxxx 11_dddddd 1_xxxxxxx  
 
 
-J1/J2 分岐命令  
+[J1/J2 分岐命令]()  
 A1/A2 算術演算命令  
 B1/B2 ビット演算命令  
 L1/L2 論理演算命令  
