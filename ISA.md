@@ -23,13 +23,13 @@ J1 ::= 00_00_ffff
 A1 ::= 00_01_0aaa  
 B1 ::= 00_01_1bbb  
 L1 ::= 00_10_llll  
-M1 ::= 00_11_mmmm  
+M1 ::= 00_11_wwws  
 
 J2 ::= 010_0_ffff 10_dddddd  
 A2 ::= 010_0_0aaa 11_dddddd  
 B2 ::= 010_0_1bbb 11_dddddd  
 L2 ::= 010_1_llll 10_dddddd  
-M2 ::= 010_1_mmmm 11_dddddd  
+M2 ::= 010_1_wwws 11_dddddd  
 S2 ::= 011_0_ssss 10_dddddd  
 R2 ::= 011_0_xxxx 11_dddddd  
 
@@ -52,7 +52,7 @@ ffff 分岐条件
 llll 論理演算の種類  
 aaa 算術演算の種類  
 bbb ビット操作の種類  
-mmmm メモリ操作時のアクセス幅  
+wwws メモリ操作時のアクセス幅とロード/ストア  
 ssss SIMD操作  
 x Reserved  
 
@@ -93,10 +93,23 @@ J2 ::= 0100ffff 10dddddd
 
 #### メモリ操作命令 M1/M2
 
-M1 ::= 00_11_wwws
-M2 ::= 010_1_wwws 11_dddddd
-www=1/2/4/8/16/32/64バイト 0のときはddddddレジスタorPdの幅に従う
-s=1 ストア s=0 ロード
+　メモリ操作命令はメモリと汎用レジスタ間でデータのコピーを行う。
+
+Mn ::= { M1 | M2 }  
+M1 ::= 0011wwws  
+M2 ::= 0101wwws 11dddddd  
+
+www 1/2/4/8/16/32/64バイト 0のときはddddddレジスタまたは直前の命令の結果Rdの幅に従う  
+s 方向 1 ストア 0 ロード  
+
+- Mn オペランドなし / バリア命令など  
+- Mn C / 絶対アドレス指定  
+- Mn Ra+C / レジスタ＋即値  
+- Mn Ra+Rb / レジスタ＋レジスタ  
+- Mn Ra+Rb+C / レジスタ＋レジスタ＋即値  
+
+
+
 
 
 ### オペランド  
