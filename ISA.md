@@ -104,15 +104,19 @@ s : 方向 1 ストア 0 ロード
 
 - Mn オペランドなし / バリア命令など  
 - Mn C / 絶対アドレス指定  
-- Mn [e],Ra,C / レジスタ＋即値  
-- Mn [e],Ra,Rb / レジスタa＋レジスタb  
-- Mn [e],Ra,Rb,C / レジスタa＋レジスタb 即値でレジスタaのPost Increment/ Pre Decrement  
+- Mn \[e\],Ra,C / レジスタ＋即値  
+- Mn \[e\],Ra,Rb / レジスタa＋レジスタb  
+- Mn \[e\],Ra,Rb,C / レジスタa＋レジスタb＋即値
 
-[e]は即値でエンディアンスワップ指定。省略可  
+[e]:拡張指定  
+e[1:0] 01..Post Increment 10..Pre Decrement 11..LEA(メモリ操作を実行せず、実行アドレスをRdに返す)  
+e[2] 1..エンディアンスワップ  実行アドレスの下位部分がエンディアンスワップで参照される。アライメントは揃えられる。  
+e[3] 1..アトミック(LL/SC)  
+e[5:4] Reserved (must be 0)  
 
 実行結果  
-ロード命令 Rd:メモリから読み出した値 Re:Effective Address Rf:無効  
-ストア命令 Rd:無効 Re:Effective Address Rf:無効  
+ロード命令 Rd:メモリから読み出した値 Re:Effective Address Rf:アライメントエラー  
+ストア命令 Rd:無効 Re:Effective Address Rf:アライメントエラー  
 
 
 ### オペランド  
