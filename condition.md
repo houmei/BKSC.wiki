@@ -77,8 +77,8 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 |0011 | FNE | Floating Not Equal |
 |0100 | FNEG | Floating Negative |
 |0101 | FPOS | Floating Positive |
-|0110 | FO | Floating Ordered |
-|0111 | FU | Floating Unordered |
+|0110 | FU | Floating Unordered |
+|0111 | FO | Floating Ordered |
 |1000 | FERR | Floating Error Occured |
 |1001 | - | Reserved |
 |1010 | - | Reserved |
