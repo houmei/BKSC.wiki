@@ -13,14 +13,14 @@
 |0101 | POS | Positive |
 |0110 | VS | Overflow Set |
 |0111 | VC | Overflow Clear |
-|1000 | CS/LTU | Carry Set / Less than Unsigned |
-|1001 | CC/GEU | Carry Clear / Greater or Equal Unsigned |
+|1000 | CS / LTU | Carry Set / Less Than Unsigned |
+|1001 | CC / GEU | Carry Clear / Greater or Equal Unsigned |
 |1010 | LEU | Less or Equal Unsigned |
-|1011 | GTU | Greater than Unsigned |
-|1100 | LT | Less than |
+|1011 | GTU | Greater Than Unsigned |
+|1100 | LT | Less Than |
 |1101 | GE | Greater or Equal |
 |1110 | LE | Less or Equal |
-|1111 | GT | Greater than |
+|1111 | GT | Greater Than |
 
 
 
