@@ -22,6 +22,27 @@
 |1110 | LE | Less or Equal |
 |1111 | GT | Greater Than |
 
+### 論理演算
+|code|mnemonic|意味|
+|:---|:---|:---|
+|0000 | N | Never |
+|0001 | A | Always | 
+|0010 | ZS | All0 |
+|0011 | ZC | Not All0 |
+|0100 | NS | Negative |
+|0101 | NC | Positive |
+|0110 | VS | Overflow Set |
+|0111 | VC | Overflow Clear |
+|1000 | CS | Carry Set |
+|1001 | CC | Carry Clear |
+|1010 | - | Reserved |
+|1011 | - | Reserved |
+|1100 | - | Reserved |
+|1101 | - | Reserved |
+|1110 | - | Reserved |
+|1111 | - | Reserved |
+
+
 
 
 - 汎用レジスタ R 4本〜64本(〜512本)
