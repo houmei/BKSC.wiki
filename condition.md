@@ -3,10 +3,10 @@
 ## 分岐条件
 
 ### 整数演算
-|code|nemonic|
+|code|mnemonic|
 |:---|:---|
-| 0000 | BN / Branch Never |
-| 0001 | BA / Branch Always | 
+|0000 | BN / Branch Never |
+|0001 | BA / Branch Always | 
 
 0010 BE / Branch Equal 
 
