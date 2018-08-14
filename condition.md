@@ -3,7 +3,8 @@
 ## 分岐条件
 
 ### 整数演算
-0000 BN / Branch Never 
+|:---|:---|
+|0000|BN / Branch Never|
 
 0001 BA / Branch Always 
 
