@@ -5,40 +5,22 @@
 ### 整数演算
 |code|mnemonic|
 |:---|:---|
-|0000 | BN / Branch Never |
-|0001 | BA / Branch Always | 
-
-0010 BE / Branch Equal 
-
-0011 BNE / Branch Not Equal 
-
-0100 BNEG / Branch Negative 
-
-0101 BPOS / Branch Positive 
-
-0110 BVS / Branch if Overflow Set 
-
-0111 BVC / Branch if Overflow Clear 
-
-1000 BCS / Branch if Carry Set / BLU Less than Unsigned 
-
-1001 BCC / Branch if Carry Clear / BGEU Greater or Equal Unsigned 
-
-1010 BLEU Branch Less or Equal Unsigned 
-
-1011 BGU Branch Greater than Unsigned 
-
-1100 BL Branch Less than 
-
-1101 BGE Branch Greater or Equal 
-
-1110 BLE Branch Less or Equal 
-
-1111 BG Branch Greater than 
-
-
-
-
+|0000 | N / Never |
+|0001 | A / Always | 
+|0010 | E / Equal |
+|0011 | NE / Not Equal |
+|0100 | NEG / Negative |
+|0101 | POS / Positive |
+|0110 | VS / Overflow Set |
+|0111 | VC / Overflow Clear |
+|1000 | CS / Carry Set / LTU / Less than Unsigned |
+|1001 | CC / Carry Clear / GEU / Greater or Equal Unsigned |
+|1010 | LEU / Less or Equal Unsigned |
+|1011 | GTU Greater than Unsigned |
+|1100 | LT / Less than |
+|1101 | GE / Greater or Equal |
+|1110 | LE / Less or Equal |
+|1111 | GT / Greater than |
 
 
 
