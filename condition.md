@@ -13,17 +13,18 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 　これらの状態により、RaとRbの大小比較ができる。  
 
 - 一致/不一致(符号付き、符号なし共通)  
-　Z Equal (Ra==Rb) / !Z Not Equal (Ra!=Rb)  
+　**Z** Equal (Ra==Rb)  
+  **!Z** Not Equal (Ra!=Rb)  
 - 大小(符号付き)  
-　N xor V Less than (Ra<Rb)  
-　!(N xor V) Greater or Equal (Ra>=Rb)  
-　Z|(N xor V) Less or Equal (Ra<=Rb)  
-　!(Z|(N xor V)) Greater than (Ra>Rb)  
+　**N xor V** Less than (Ra<Rb)  
+　**!(N xor V)** Greater or Equal (Ra>=Rb)  
+　**Z|(N xor V)** Less or Equal (Ra<=Rb)  
+　**!(Z|(N xor V))** Greater than (Ra>Rb)  
 - 大小(符号なし)  
-　C|Z Less or Equal Unsigned  
-　!(C|Z) Greater Unsigned  
-　C Less than Unsigned  
-　!C Greater or Equal Unsigned  
+　**C|Z** Less or Equal Unsigned  
+　**!(C|Z)** Greater Unsigned  
+　**C** Less than Unsigned  
+　**!C** Greater or Equal Unsigned  
 
 |code|mnemonic|意味|
 |:---|:---|:---|
