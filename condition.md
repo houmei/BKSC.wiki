@@ -2,15 +2,29 @@
 
 ## 分岐条件
 
+
+
+### 整数演算
  レジスタRaからレジスタRbを引いた結果を以下のフラグで表す。  
 Z ... 演算結果がゼロ  
 N ... 演算結果がマイナス (最上位ビットMSBが1)  
 V ... 演算結果が2の補数の範囲外　オーバーフロー  
 C ... 演算結果が符号なしの加算でキャリー発生/符号なし減算の場合はボロー発生  
+　これらの状態により、RaとRbの大小比較ができる。  
 
+- 一致/不一致(符号付き、符号なし共通)  
+　Z Equal (Ra==Rb) / !Z Not Equal (Ra!=Rb)  
+- 大小(符号付き)  
+　N xor V Less than (Ra<Rb)  
+　!(N xor V) Greater or Equal (Ra>=Rb)  
+　Z|(N xor V) Less or Equal (Ra<=Rb)  
+　!(Z|(N xor V)) Greater than (Ra>Rb)  
+- 大小(符号なし)  
+　C|Z Less or Equal Unsigned  
+　!(C|Z) Greater Unsigned  
+　C Less than Unsigned  
+　!C Greater or Equal Unsigned  
 
-
-### 整数演算
 |code|mnemonic|意味|
 |:---|:---|:---|
 |0000 | N | Never |
