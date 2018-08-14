@@ -42,6 +42,27 @@
 |1110 | - | Reserved |
 |1111 | - | Reserved |
 
+### 浮動小数点演算
+|code|mnemonic|意味|
+|:---|:---|:---|
+|0000 | N | Never |
+|0001 | A | Always | 
+|0010 | FEQ | Floating Equal |
+|0011 | FNE | Floating Not Equal |
+|0100 | FNEG | Floating Negative |
+|0101 | FPOS | Floating Positive |
+|0110 | FO | Floating Ordered |
+|0111 | FU | Floating Unordered |
+|1000 | FERR | Floating Error Occured |
+|1001 | - | Reserved |
+|1010 | - | Reserved |
+|1011 | - | Reserved |
+|1100 | FLT | Floating Less Than |
+|1101 | FGE | Floating Greater or Equal |
+|1110 | FLE | Floating Less or Equal |
+|1111 | FGT | Floating Greater Than |
+
+
 
 
 
