@@ -69,6 +69,23 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 |1111 | - | Reserved |
 
 ### 浮動小数点演算
+
+　演算結果の符号ビットと残りのビットが非0かどうかで判断する。片方がNaNなど比較不能な場合はUnorederedとなる。  
+内部で使うフラグは以下の通り。
+L Less  
+G Greater  
+E Equal  
+U Unordered  
+
+E Floating Equal  
+L|G Floating Not Equal  
+E|G Floating Greater or Equal  
+G Floating Greater than  
+E|L Floating Less or Equal  
+L Floating Less than  
+U Floating Unordered
+
+
 |code|mnemonic|意味|
 |:---|:---|:---|
 |0000 | N | Never |
@@ -90,12 +107,7 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 
 
 
+***
 
-
-- 汎用レジスタ R 4本〜64本(〜512本)
-
-　汎用レジスタのサイズ 2ⁿバイト単位(n≧0)
-
-- プログラムカウンタ PC
-
-　汎用レジスタと同一サイズ。アドレス空間は2ⁿバイト単位となる。
+補足
+- SPARCではUnorederdを含めた大小関係14パターンで条件を判断する。AlphaはUnorderedを無視する。
