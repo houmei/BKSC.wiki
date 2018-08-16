@@ -49,24 +49,24 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 　論理演算の比較結果は整数演算に準じる。数値の大小比較は行わない。  
 
 
-|code|mnemonic|意味|
-|:---|:---|:---|
-|0000 | N | Never |
-|0001 | A | Always | 
-|0010 | ZS | All0 |
-|0011 | ZC | Not All0 |
-|0100 | NS | Negative |
-|0101 | NC | Positive |
-|0110 | VS | Overflow Set |
-|0111 | VC | Overflow Clear |
-|1000 | CS | Carry Set |
-|1001 | CC | Carry Clear |
-|1010 | - | Reserved |
-|1011 | - | Reserved |
-|1100 | - | Reserved |
-|1101 | - | Reserved |
-|1110 | - | Reserved |
-|1111 | - | Reserved |
+|code|mnemonic|flag|意味|
+|:---|:---|:---:|:---|
+|0000 | N | 0 | Never |
+|0001 | A | 1 | Always | 
+|0010 | ZS | Z | All0 |
+|0011 | ZC | !Z | Not All0 |
+|0100 | NS | N | MSB=1 |
+|0101 | NC | !N | MSB=0 |
+|0110 | VS | V | Overflow Set |
+|0111 | VC | !V | Overflow Clear |
+|1000 | CS | C | Carry Set |
+|1001 | CC | !C | Carry Clear |
+|1010 | - | - | Reserved |
+|1011 | - | - | Reserved |
+|1100 | - | - | Reserved |
+|1101 | - | - | Reserved |
+|1110 | - | - | Reserved |
+|1111 | - | - | Reserved |
 
 ### 浮動小数点演算
 
