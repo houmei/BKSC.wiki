@@ -17,32 +17,32 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 - 大小(符号付き)  
 　**N xor V** Less than (Ra<Rb)  
 　**!(N xor V)** Greater or Equal (Ra>=Rb)  
-　**Z|(N xor V)** Less or Equal (Ra<=Rb)  
-　**!(Z|(N xor V))** Greater than (Ra>Rb)  
+　**Z or (N xor V)** Less or Equal (Ra<=Rb)  
+　**!(Z or (N xor V))** Greater than (Ra>Rb)  
 - 大小(符号なし)  
-　**C|Z** Less or Equal Unsigned  
-　**!(C|Z)** Greater Unsigned  
+　**C or Z** Less or Equal Unsigned  
+　**!(C or Z)** Greater Unsigned  
 　**C** Less than Unsigned  
 　**!C** Greater or Equal Unsigned  
 
 |code|mnemonic|意味|
-|:---|:---|:---|
-|0000 | N | Never |
-|0001 | A | Always | 
-|0010 | E | Equal |
-|0011 | NE | Not Equal |
-|0100 | NEG | Negative |
-|0101 | POS | Positive |
-|0110 | VS | Overflow Set |
-|0111 | VC | Overflow Clear |
-|1000 | CS / LTU | Carry Set / Less Than Unsigned |
-|1001 | CC / GEU | Carry Clear / Greater or Equal Unsigned |
-|1010 | LEU | Less or Equal Unsigned |
-|1011 | GTU | Greater Than Unsigned |
-|1100 | LT | Less Than |
-|1101 | GE | Greater or Equal |
-|1110 | LE | Less or Equal |
-|1111 | GT | Greater Than |
+|:---|:---|:---:|:---|
+|0000 | N | 0 | Never |
+|0001 | A | 1 |Always | 
+|0010 | E | Z | Equal |
+|0011 | NE | !Z | Not Equal |
+|0100 | NEG | N | Negative |
+|0101 | POS | !N | Positive |
+|0110 | VS | V | Overflow Set |
+|0111 | VC | !V | Overflow Clear |
+|1000 | CS / LTU | C | Carry Set / Less Than Unsigned |
+|1001 | CC / GEU | !C | Carry Clear / Greater or Equal Unsigned |
+|1010 | LEU | C or Z | Less or Equal Unsigned |
+|1011 | GTU | !(C or Z) | Greater Than Unsigned |
+|1100 | LT | N xor V | Less Than |
+|1101 | GE | !(N xor V) | Greater or Equal |
+|1110 | LE | Z or (N xor V) | Less or Equal |
+|1111 | GT | !(Z or (N xor V)) | Greater Than |
 
 ### 論理演算
 
