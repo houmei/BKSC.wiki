@@ -25,7 +25,7 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 　**C** Less than Unsigned  
 　**!C** Greater or Equal Unsigned  
 
-|code|mnemonic|意味|
+|code|mnemonic|flag|意味|
 |:---|:---|:---:|:---|
 |0000 | N | 0 | Never |
 |0001 | A | 1 |Always | 
