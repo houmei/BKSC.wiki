@@ -87,24 +87,24 @@ L Floating Less than
 U Floating Unordered
 
 
-|code|mnemonic|意味|
-|:---|:---|:---|
-|0000 | N | Never |
-|0001 | A | Always | 
-|0010 | FEQ | Floating Equal |
-|0011 | FNE | Floating Not Equal |
-|0100 | FNEG | Floating Negative |
-|0101 | FPOS | Floating Positive |
-|0110 | FU | Floating Unordered |
-|0111 | FO | Floating Ordered |
-|1000 | FERR | Floating Error Occured |
-|1001 | - | Reserved |
-|1010 | - | Reserved |
-|1011 | - | Reserved |
-|1100 | FLT | Floating Less Than |
-|1101 | FGE | Floating Greater or Equal |
-|1110 | FLE | Floating Less or Equal |
-|1111 | FGT | Floating Greater Than |
+|code|mnemonic|flag|意味|
+|:---|:---|:---:|:---|
+|0000 | N | 0 | Never |
+|0001 | A | 1 | Always | 
+|0010 | FEQ | E | Floating Equal |
+|0011 | FNE | L or G | Floating Not Equal |
+|0100 | FNEG | | Floating Negative |
+|0101 | FPOS | | Floating Positive |
+|0110 | FU | U | Floating Unordered |
+|0111 | FO | !U | Floating Ordered |
+|1000 | FERR | | Floating Error Occured |
+|1001 | - | | Reserved |
+|1010 | - | | Reserved |
+|1011 | - | | Reserved |
+|1100 | FLT | L | Floating Less Than |
+|1101 | FGE | E or G | Floating Greater or Equal |
+|1110 | FLE | E or L | Floating Less or Equal |
+|1111 | FGT | G | Floating Greater Than |
 
 
 
