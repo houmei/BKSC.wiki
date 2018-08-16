@@ -78,15 +78,6 @@ G Greater
 E Equal  
 U Unordered  
 
-E Floating Equal  
-L|G Floating Not Equal  
-E|G Floating Greater or Equal  
-G Floating Greater than  
-E|L Floating Less or Equal  
-L Floating Less than  
-U Floating Unordered
-
-
 |code|mnemonic|flag|意味|
 |:---|:---|:---:|:---|
 |0000 | N | 0 | Never |
