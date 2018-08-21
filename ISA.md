@@ -33,9 +33,10 @@
 　　L3 ::= 011_1_xxxx 10_dddddd 1_xxxxxxx  
 　　M3 ::= 011_1_xxxx 11_dddddd 1_xxxxxxx  
 
-オペランド OP ::= { C | C R [R] [R] [C] | R [R] [R] [C] }  
+オペランド OP ::= { C | [M] R [C] }  
 　即値 C ::= { 11_cccccc }+  
-　レジスタ R ::= 10_rrrrrr  
+　修飾子 M ::= { 11_cccccc }+  
+　レジスタ R ::= { 10_rrrrrr }+  
 
 
 [分岐命令 J1/J2](ISA#分岐命令-j1j2)  
