@@ -35,5 +35,5 @@ J2 ::= 0100cond 10dddddd
 
 　  Rd:次命令アドレス 　Re:分岐先アドレス 　Rf:分岐成立/分岐非成立
 
-cond (4bit) : 分岐条件  
+cond (4bit) : [分岐条件](branch)  
 dddddd (6bit) : 次命令のアドレスを保存する汎用レジスタ番号  
