@@ -24,4 +24,4 @@
 ***
 
 補足
-- SPARCではUnorederdを含めた大小関係14パターンで条件を判断する。AlphaはUnorderedを無視する。
+
