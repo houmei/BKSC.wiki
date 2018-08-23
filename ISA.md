@@ -14,17 +14,17 @@
 
 オペコード CO ::= { CO1 | CO2 | CO3 }  
 　1バイト命令 CO1 ::= { J1 | A1 | B1 | L1 | M1 }  
-　　J1 ::= 00_00_ffff  
-　　A1 ::= 00_01_0aaa  
-　　B1 ::= 00_01_1bbb  
-　　L1 ::= 00_10_llll  
+　　J1 ::= 00_00_cond  
+　　A1 ::= 00_01_0alu  
+　　B1 ::= 00_01_1bit  
+　　L1 ::= 00_10_lgic  
 　　M1 ::= 00_11_wwws  
 
 　2バイト命令 CO2 ::= { J2 | A2 | B2 | L2 | M2 | S2 | R2 }  
-　　J2 ::= 010_0_ffff 10_dddddd  
-　　A2 ::= 010_0_0aaa 11_dddddd  
-　　B2 ::= 010_0_1bbb 11_dddddd  
-　　L2 ::= 010_1_llll 10_dddddd  
+　　J2 ::= 010_0_cond 10_dddddd  
+　　A2 ::= 010_0_0alu 11_dddddd  
+　　B2 ::= 010_0_1bit 11_dddddd  
+　　L2 ::= 010_1_lgic 10_dddddd  
 　　M2 ::= 010_1_wwws 11_dddddd  
 　　S2 ::= 011_0_ssss 10_dddddd  
 　　R2 ::= 011_0_xxxx 11_dddddd  
@@ -51,10 +51,10 @@ R2/L3/M3 Reserved
 dddddd 演算結果を格納するレジスタ番号の指定 Rd  
 cccccc 即値の要素 6bit  
 rrrrrr レジスタ番号の指定 Ra/Rb/Rc  
-ffff 分岐条件  
-llll 論理演算の種類  
-aaa 算術演算の種類  
-bbb ビット操作の種類  
+cond 分岐条件  
+lgic 論理演算の種類  
+alu 算術演算の種類  
+bit ビット操作の種類  
 wwws メモリ操作時のアクセス幅とロード/ストア  
 ssss SIMD操作  
 x Reserved  
@@ -66,8 +66,8 @@ x Reserved
 　分岐命令は直前に実行した命令の状態(Rf)を参照、またはオペランド内で指定された2つのレジスタの値を比較し、分岐条件により分岐/非分岐を判断してプログラムの流れを制御する。相対分岐の基準は次命令アドレス。サブルーチンコールでは、サブルーチンの入口で戻るべきアドレスが渡されるので、それを保存してサブルーチン終了時にレジスタ指定の分岐で戻る。
 
 Jn ::= { J1 | J2 }  
-J1 ::= 0000ffff  
-J2 ::= 0100ffff 10dddddd  
+J1 ::= 0000cond  
+J2 ::= 0100cond 10dddddd  
 
 - Jn オペランドなし / 1命令スキップ  
 - Jn C / 相対分岐C  
@@ -85,7 +85,7 @@ J2 ::= 0100ffff 10dddddd
 　Re:分岐先アドレス
 　Rf:分岐成立/分岐非成立
 
-ffff : 分岐条件  
+cond : 分岐条件  
 
 
 
