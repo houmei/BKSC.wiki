@@ -20,8 +20,10 @@
 - フラグFの変化はZ(All0)とN(MSB=1)。
 
 ## 例外
+- Illigal Opecode(Logical operation) 不正命令(論理演算)
+- Reserved Opecode(Logical operation)　命令エミュレーショントラップ(論理演算)
 - Illigal Opeland(Logical operation) 不正オペランド(論理演算)
-- Emulation Trap(Logical operation)　命令エミュレーショントラップ(論理演算)
+- Reserved Opeland(Logical operation) 未サポートオペランド(論理演算)
 
 ## 二項論理演算命令
 
