@@ -27,14 +27,16 @@
 第一引数と第二引数の論理積  
 %Rd = %r1 and %r2  
 
-00100000 {11cccccc}+ AND %temp,const  
-00100000 10aaaaaa AND %temp,%Ra  
-00100000 10aaaaaa {11cccccc}+ AND %Ra,const  
-00100000 10aaaaaa 10bbbbbb AND %Ra,%Rb  
-01010000 10dddddd {11cccccc}+ AND %temp,const,%Rd  
-01010000 10dddddd 10aaaaaa AND %temp,%Ra,%Rd  
-01010000 10dddddd 10aaaaaa {11cccccc}+ AND %Ra,const,%Rd  
-01010000 10dddddd 10aaaaaa 10bbbbbb AND %Ra,%Rb,%Rd  
+| code | assembly |
+|:---|:---|
+| 00100000 {11cccccc}+ | AND %temp,const  |
+| 00100000 10aaaaaa | AND %temp,%Ra  |
+| 00100000 10aaaaaa {11cccccc}+ | AND %Ra,const  |
+| 00100000 10aaaaaa 10bbbbbb | AND %Ra,%Rb  |
+| 01010000 10dddddd {11cccccc}+ | AND %temp,const,%Rd  |
+| 01010000 10dddddd 10aaaaaa | AND %temp,%Ra,%Rd  |
+| 01010000 10dddddd 10aaaaaa {11cccccc}+ | AND %Ra,const,%Rd  |
+| 01010000 10dddddd 10aaaaaa 10bbbbbb | AND %Ra,%Rb,%Rd  |
 
 
 ### OR
