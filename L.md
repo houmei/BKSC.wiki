@@ -22,7 +22,7 @@
 - Illigal Opeland(Logical operation) 不正オペランド(論理演算)
 - Emulation Trap(Logical operation)　命令エミュレーショントラップ(論理演算)
 
-## アセンブリ表記
+## 二項論理演算命令
 
 ### AND
 
@@ -70,7 +70,7 @@
 
 ### NSELB
 
-## 単項演算命令
+## 単項論理演算命令
 
 ### NOT
 
