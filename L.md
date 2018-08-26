@@ -19,6 +19,7 @@
 
 ## 例外
 - Illigal Opeland(Logical operation) 不正オペランド(論理演算)
+- Emulation Trap(Logical operation)　命令エミュレーショントラップ(論理演算)
 
 ## アセンブリ表記
 
@@ -67,3 +68,13 @@
 ### ALL1
 
 ### NSELB
+
+## 単項演算命令
+
+### NOT
+
+### POPC
+
+### CLZ
+
+### CTZ
