@@ -4,7 +4,7 @@
 
 |code|mnemonic|flag|意味|
 |:---|:---|:---:|:---|
-|0011 | SELA | A | Select A |
+|0011 | SELA/THRU | A | Select A |
 |0110 | ALL0 | 0 | All 0 |
 |0111 | SELB | B | Select B |
 |0010 | XOR | A xor B | XOR |
@@ -12,7 +12,7 @@
 |0100 | ANDN | !A and B | AND |
 |0001 | OR | A or B | OR | 
 |0101 | ORN | !A or B | OR |
-|1011 | NSELA | !A | not A |
+|1011 | NSELA/NOT | !A | not A |
 |1110 | ALL1 | 1 | All 1 |
 |1111 | NSELB | !B | not B |
 |1010 | NXOR | !(A xor B) | NXOR |
