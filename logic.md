@@ -4,22 +4,22 @@
 
 |code|mnemonic|flag|意味|
 |:---|:---|:---:|:---|
-|0011 | SELA/THRU | A | Select A |
-|0110 | ALL0 | 0 | All 0 |
-|0111 | SELB | B | Select B |
-|0010 | XOR | A xor B | XOR |
-|0000 | AND | A and B | AND |
-|0100 | ANDN | !A and B | AND |
-|0001 | OR | A or B | OR | 
-|0101 | ORN | !A or B | OR |
-|1011 | NSELA/NOT | !A | not A |
-|1110 | ALL1 | 1 | All 1 |
-|1111 | NSELB | !B | not B |
-|1010 | NXOR | !(A xor B) | NXOR |
-|1000 | NAND | !(A and B) | NAND |
-|1100 | NANDN | !(!A and B)  | NAND |
-|1001 | NOR | !(A or B) | NOR |
-|1101 | NORN | !(!A or B) | NOR |
+| 0000 | ALL0 | 0 | All 0 |
+| 0001 | ALL1 | 1 | All 1 |
+| 0010 | SELA/THRU | A | Select A |
+| 0011 | NSELA/NOT | !A | not A |
+| 0100 | SELB | B | Select B |
+| 0101 | NSELB | !B | not B |
+| 0110 | XOR | A xor B | XOR |
+| 0111 | NXOR | !(A xor B) | NXOR |
+| 1000 | AND | A and B | AND |
+| 1001 | NAND | !(A and B) | NAND |
+| 1010 | ANDN | !A and B | AND |
+| 1011 | NANDN | !(!A and B)  | NAND |
+| 1100 | OR | A or B | OR | 
+| 1101 | NOR | !(A or B) | NOR |
+| 1110 | ORN | !A or B | OR |
+| 1111 | NORN | !(!A or B) | NOR |
 
 ***
 
