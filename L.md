@@ -47,7 +47,7 @@
 
 ### XOR
 
-### SELA THRU
+### SELA THRU NOP
 
 ### ANDN
 
