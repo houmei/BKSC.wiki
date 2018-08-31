@@ -15,6 +15,7 @@
 オペコード CO ::= { CO1 | CO2 | CO3 }  
 
 　1バイト命令 CO1 ::= { J1 | A1 | B1 | L1 | M1 }  
+
     J1 ::= 00_00_cond  
     A1 ::= 00_01_0alu  
     B1 ::= 00_01_1bit  
@@ -22,22 +23,25 @@
     M1 ::= 00_11_wwws  
 
 　2バイト命令 CO2 ::= { J2 | A2 | B2 | L2 | M2 | S2 | R2 }  
-　　J2 ::= 010_0_cond 10_dddddd  
-　　A2 ::= 010_0_0alu 11_dddddd  
-　　B2 ::= 010_0_1bit 11_dddddd  
-　　L2 ::= 010_1_lgic 10_dddddd  
-　　M2 ::= 010_1_wwws 11_dddddd  
-　　S2 ::= 011_0_ssss 10_dddddd  
-　　R2 ::= 011_0_xxxx 11_dddddd  
+
+    J2 ::= 010_0_cond 10_dddddd  
+    A2 ::= 010_0_0alu 11_dddddd  
+    B2 ::= 010_0_1bit 11_dddddd  
+    L2 ::= 010_1_lgic 10_dddddd  
+    M2 ::= 010_1_wwws 11_dddddd  
+    S2 ::= 011_0_ssss 10_dddddd  
+    R2 ::= 011_0_xxxx 11_dddddd  
 
 　3バイト命令 CO3 ::= { L3 | M3 }  
-　　L3 ::= 011_1_xxxx 10_dddddd 1_xxxxxxx  
-　　M3 ::= 011_1_xxxx 11_dddddd 1_xxxxxxx  
+
+    L3 ::= 011_1_xxxx 10_dddddd 1_xxxxxxx  
+    M3 ::= 011_1_xxxx 11_dddddd 1_xxxxxxx  
 
 オペランド OP ::= { C | [M] R [C] }  
-　即値 C ::= { 11_cccccc }+  
-　修飾子 M ::= { 11_cccccc }+  
-　レジスタ R ::= { 10_rrrrrr }+  
+
+    即値 C ::= { 11_cccccc }+  
+    修飾子 M ::= { 11_cccccc }+  
+    レジスタ R ::= { 10_rrrrrr }+  
 
 ## 命令種別
 
