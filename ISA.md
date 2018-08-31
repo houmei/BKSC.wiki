@@ -13,12 +13,13 @@
 命令列 Stream ::= { CO | CO OP }+  
 
 オペコード CO ::= { CO1 | CO2 | CO3 }  
+
 　1バイト命令 CO1 ::= { J1 | A1 | B1 | L1 | M1 }  
-　　J1 ::= 00_00_cond  
-　　A1 ::= 00_01_0alu  
-　　B1 ::= 00_01_1bit  
-　　L1 ::= 00_10_lgic  
-　　M1 ::= 00_11_wwws  
+    J1 ::= 00_00_cond  
+    A1 ::= 00_01_0alu  
+    B1 ::= 00_01_1bit  
+    L1 ::= 00_10_lgic  
+    M1 ::= 00_11_wwws  
 
 　2バイト命令 CO2 ::= { J2 | A2 | B2 | L2 | M2 | S2 | R2 }  
 　　J2 ::= 010_0_cond 10_dddddd  
