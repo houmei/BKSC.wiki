@@ -47,6 +47,7 @@
 
 第１引数と第２引数の論理積の否定  
 %Rd = !(%r1 and %r2)  
+
 | assembly | code |
 |:---|:---|
 | NAND %temp,const | 00101001 {11cccccc}+ |
