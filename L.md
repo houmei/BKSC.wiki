@@ -92,27 +92,21 @@
 | NANDN %Ra,const,%Rd | 01011011 10dddddd 10aaaaaa {11cccccc}+ |
 | NANDN %Ra,%Rb,%Rd | 01011011 10dddddd 10aaaaaa 10bbbbbb |
 
-
 ### OR
-
-### XOR
-
-### SELA THRU NOP
-
-
-### ORN
-
-### ALL0
-
-第１引数の型とサイズに合わせ、全ビットを1にする。第２引数は無視する。  
-
-### SELB
-
-第１引数の型とサイズに合わせた第２引数の値  
 
 ### NOR
 
+### ORN
+
+### NORN
+
+### XOR
+
 ### NXOR
+
+
+### SELA THRU NOP
+
 
 ### NSELA NOT
 
@@ -132,16 +126,22 @@
 | NSELA %Ra,const,%Rd | 01011011 10dddddd 10aaaaaa {11cccccc}+ |
 | NSELA %Ra,%Rb,%Rd | 01011011 10dddddd 10aaaaaa 10bbbbbb |
 
+### SELB
 
-### NORN
+### NSELB
+
+第１引数の型とサイズに合わせた第２引数の値の否定  
+
+第１引数の型とサイズに合わせた第２引数の値  
+
+### ALL0
+
+第１引数の型とサイズに合わせ、全ビットを1にする。第２引数は無視する。  
 
 ### ALL1
 
 第１引数の型とサイズに合わせ、全ビットを1にする。第２引数は無視する。  
 
-### NSELB
-
-第１引数の型とサイズに合わせた第２引数の値の否定  
 
 ## 単項論理演算命令
 ※単項演算命令、このままでは引数が取れない
