@@ -59,13 +59,46 @@
 | NAND %Ra,const,%Rd | 01011001 10dddddd 10aaaaaa {11cccccc}+ |
 | NAND %Ra,%Rb,%Rd | 01011001 10dddddd 10aaaaaa 10bbbbbb |
 
+### ANDN
+
+第１引数の否定と第２引数の論理積  
+%Rd = !%r1 and %r2  
+
+| assembly | code |
+|:---|:---|
+| ANDN %temp,const | 00101010 {11cccccc}+ |
+| ANDN %temp,%Ra | 00101010 10aaaaaa |
+| ANDN %Ra,const | 00101010 10aaaaaa {11cccccc}+ |
+| ANDN %Ra,%Rb | 00101010 10aaaaaa 10bbbbbb |
+| ANDN %temp,const,%Rd | 01011010 10dddddd {11cccccc}+ |
+| ANDN %temp,%Ra,%Rd | 01011010 10dddddd 10aaaaaa |
+| ANDN %Ra,const,%Rd | 01011010 10dddddd 10aaaaaa {11cccccc}+ |
+| ANDN %Ra,%Rb,%Rd | 01011010 10dddddd 10aaaaaa 10bbbbbb |
+
+### NANDN
+
+第１引数の否定と第２引数の論理積の否定  
+%Rd = !(!%r1 and %r2)  
+
+
+| assembly | code |
+|:---|:---|
+| NANDN %temp,const | 00101011 {11cccccc}+ |
+| NANDN %temp,%Ra | 00101011 10aaaaaa |
+| NANDN %Ra,const | 00101011 10aaaaaa {11cccccc}+ |
+| NANDN %Ra,%Rb | 00101011 10aaaaaa 10bbbbbb |
+| NANDN %temp,const,%Rd | 01011011 10dddddd {11cccccc}+ |
+| NANDN %temp,%Ra,%Rd | 01011011 10dddddd 10aaaaaa |
+| NANDN %Ra,const,%Rd | 01011011 10dddddd 10aaaaaa {11cccccc}+ |
+| NANDN %Ra,%Rb,%Rd | 01011011 10dddddd 10aaaaaa 10bbbbbb |
+
+
 ### OR
 
 ### XOR
 
 ### SELA THRU NOP
 
-### ANDN
 
 ### ORN
 
@@ -99,7 +132,6 @@
 | NSELA %Ra,const,%Rd | 01011011 10dddddd 10aaaaaa {11cccccc}+ |
 | NSELA %Ra,%Rb,%Rd | 01011011 10dddddd 10aaaaaa 10bbbbbb |
 
-### NANDN
 
 ### NORN
 
