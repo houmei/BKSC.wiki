@@ -34,14 +34,29 @@
 
 | assembly | code |
 |:---|:---|
-| AND %temp,const | 00100000 {11cccccc}+ |
-| AND %temp,%Ra | 00100000 10aaaaaa |
-| AND %Ra,const | 00100000 10aaaaaa {11cccccc}+ |
-| AND %Ra,%Rb | 00100000 10aaaaaa 10bbbbbb |
-| AND %temp,const,%Rd | 01010000 10dddddd {11cccccc}+ |
-| AND %temp,%Ra,%Rd | 01010000 10dddddd 10aaaaaa |
-| AND %Ra,const,%Rd | 01010000 10dddddd 10aaaaaa {11cccccc}+ |
-| AND %Ra,%Rb,%Rd | 01010000 10dddddd 10aaaaaa 10bbbbbb |
+| AND %temp,const | 00101000 {11cccccc}+ |
+| AND %temp,%Ra | 00101000 10aaaaaa |
+| AND %Ra,const | 00101000 10aaaaaa {11cccccc}+ |
+| AND %Ra,%Rb | 00101000 10aaaaaa 10bbbbbb |
+| AND %temp,const,%Rd | 01011000 10dddddd {11cccccc}+ |
+| AND %temp,%Ra,%Rd | 01011000 10dddddd 10aaaaaa |
+| AND %Ra,const,%Rd | 01011000 10dddddd 10aaaaaa {11cccccc}+ |
+| AND %Ra,%Rb,%Rd | 01011000 10dddddd 10aaaaaa 10bbbbbb |
+
+### NAND
+
+第１引数と第２引数の論理積の否定  
+%Rd = !(%r1 and %r2)  
+| assembly | code |
+|:---|:---|
+| NAND %temp,const | 00101001 {11cccccc}+ |
+| NAND %temp,%Ra | 00101001 10aaaaaa |
+| NAND %Ra,const | 00101001 10aaaaaa {11cccccc}+ |
+| NAND %Ra,%Rb | 00101001 10aaaaaa 10bbbbbb |
+| NAND %temp,const,%Rd | 01011001 10dddddd {11cccccc}+ |
+| NAND %temp,%Ra,%Rd | 01011001 10dddddd 10aaaaaa |
+| NAND %Ra,const,%Rd | 01011001 10dddddd 10aaaaaa {11cccccc}+ |
+| NAND %Ra,%Rb,%Rd | 01011001 10dddddd 10aaaaaa 10bbbbbb |
 
 ### OR
 
@@ -60,8 +75,6 @@
 ### SELB
 
 第１引数の型とサイズに合わせた第２引数の値  
-
-### NAND
 
 ### NOR
 
