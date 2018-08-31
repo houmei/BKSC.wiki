@@ -34,12 +34,12 @@
 
 | assembly | code |
 |:---|:---|
-| AND %temp,const | 00101000 {11cccccc}+ |
-| AND %temp,%Ra | 00101000 10aaaaaa |
+| AND %Pd,const | 00101000 {11cccccc}+ |
+| AND %Pd,%Ra | 00101000 10aaaaaa |
 | AND %Ra,const | 00101000 10aaaaaa {11cccccc}+ |
 | AND %Ra,%Rb | 00101000 10aaaaaa 10bbbbbb |
-| AND %temp,const,%Rd | 01011000 10dddddd {11cccccc}+ |
-| AND %temp,%Ra,%Rd | 01011000 10dddddd 10aaaaaa |
+| AND %Pd,const,%Rd | 01011000 10dddddd {11cccccc}+ |
+| AND %Pd,%Ra,%Rd | 01011000 10dddddd 10aaaaaa |
 | AND %Ra,const,%Rd | 01011000 10dddddd 10aaaaaa {11cccccc}+ |
 | AND %Ra,%Rb,%Rd | 01011000 10dddddd 10aaaaaa 10bbbbbb |
 
@@ -50,12 +50,12 @@
 
 | assembly | code |
 |:---|:---|
-| NAND %temp,const | 00101001 {11cccccc}+ |
-| NAND %temp,%Ra | 00101001 10aaaaaa |
+| NAND %Pd,const | 00101001 {11cccccc}+ |
+| NAND %Pd,%Ra | 00101001 10aaaaaa |
 | NAND %Ra,const | 00101001 10aaaaaa {11cccccc}+ |
 | NAND %Ra,%Rb | 00101001 10aaaaaa 10bbbbbb |
-| NAND %temp,const,%Rd | 01011001 10dddddd {11cccccc}+ |
-| NAND %temp,%Ra,%Rd | 01011001 10dddddd 10aaaaaa |
+| NAND %Pd,const,%Rd | 01011001 10dddddd {11cccccc}+ |
+| NAND %Pd,%Ra,%Rd | 01011001 10dddddd 10aaaaaa |
 | NAND %Ra,const,%Rd | 01011001 10dddddd 10aaaaaa {11cccccc}+ |
 | NAND %Ra,%Rb,%Rd | 01011001 10dddddd 10aaaaaa 10bbbbbb |
 
@@ -66,12 +66,12 @@
 
 | assembly | code |
 |:---|:---|
-| ANDN %temp,const | 00101010 {11cccccc}+ |
-| ANDN %temp,%Ra | 00101010 10aaaaaa |
+| ANDN %Pd,const | 00101010 {11cccccc}+ |
+| ANDN %Pd,%Ra | 00101010 10aaaaaa |
 | ANDN %Ra,const | 00101010 10aaaaaa {11cccccc}+ |
 | ANDN %Ra,%Rb | 00101010 10aaaaaa 10bbbbbb |
-| ANDN %temp,const,%Rd | 01011010 10dddddd {11cccccc}+ |
-| ANDN %temp,%Ra,%Rd | 01011010 10dddddd 10aaaaaa |
+| ANDN %Pd,const,%Rd | 01011010 10dddddd {11cccccc}+ |
+| ANDN %Pd,%Ra,%Rd | 01011010 10dddddd 10aaaaaa |
 | ANDN %Ra,const,%Rd | 01011010 10dddddd 10aaaaaa {11cccccc}+ |
 | ANDN %Ra,%Rb,%Rd | 01011010 10dddddd 10aaaaaa 10bbbbbb |
 
@@ -80,15 +80,14 @@
 第１引数の否定と第２引数の論理積の否定  
 %Rd = !(!%r1 and %r2)  
 
-
 | assembly | code |
 |:---|:---|
-| NANDN %temp,const | 00101011 {11cccccc}+ |
-| NANDN %temp,%Ra | 00101011 10aaaaaa |
+| NANDN %Pd,const | 00101011 {11cccccc}+ |
+| NANDN %Pd,%Ra | 00101011 10aaaaaa |
 | NANDN %Ra,const | 00101011 10aaaaaa {11cccccc}+ |
 | NANDN %Ra,%Rb | 00101011 10aaaaaa 10bbbbbb |
-| NANDN %temp,const,%Rd | 01011011 10dddddd {11cccccc}+ |
-| NANDN %temp,%Ra,%Rd | 01011011 10dddddd 10aaaaaa |
+| NANDN %Pd,const,%Rd | 01011011 10dddddd {11cccccc}+ |
+| NANDN %Pd,%Ra,%Rd | 01011011 10dddddd 10aaaaaa |
 | NANDN %Ra,const,%Rd | 01011011 10dddddd 10aaaaaa {11cccccc}+ |
 | NANDN %Ra,%Rb,%Rd | 01011011 10dddddd 10aaaaaa 10bbbbbb |
 
@@ -115,14 +114,14 @@
 
 | assembly | code |
 |:---|:---|
-| NOT %temp | 00101011 |
-| NSELA %temp,const | 00101011 {11cccccc}+ |
-| NSELA %temp,%Ra | 00101011 10aaaaaa |
+| NOT %Pd | 00101011 |
+| NSELA %Pd,const | 00101011 {11cccccc}+ |
+| NSELA %Pd,%Ra | 00101011 10aaaaaa |
 | NSELA %Ra,const | 00101011 10aaaaaa {11cccccc}+ |
 | NSELA %Ra,%Rb | 00101011 10aaaaaa 10bbbbbb |
-| NOT %temp,%Rd | 010101011 10dddddd |
-| NSELA %temp,const,%Rd | 010101011 10dddddd {11cccccc}+ |
-| NSELA %temp,%Ra,%Rd | 01011011 10dddddd 10aaaaaa |
+| NOT %Pd,%Rd | 010101011 10dddddd |
+| NSELA %Pd,const,%Rd | 010101011 10dddddd {11cccccc}+ |
+| NSELA %Pd,%Ra,%Rd | 01011011 10dddddd 10aaaaaa |
 | NSELA %Ra,const,%Rd | 01011011 10dddddd 10aaaaaa {11cccccc}+ |
 | NSELA %Ra,%Rb,%Rd | 01011011 10dddddd 10aaaaaa 10bbbbbb |
 
@@ -150,19 +149,19 @@
 
 | assembly | code |
 |:---|:---|
-| POPC %temp | 00101000 |
-| POPC %temp,%Rd | 010101000 10dddddd |
+| POPC %Pd | 00101000 |
+| POPC %Pd,%Rd | 010101000 10dddddd |
 
 ### CLZ
 
 | assembly | code |
 |:---|:---|
-| CLZ %temp | 00101001 |
-| CLZ %temp,%Rd | 010101001 10dddddd |
+| CLZ %Pd | 00101001 |
+| CLZ %Pd,%Rd | 010101001 10dddddd |
 
 ### CTZ
 
 | assembly | code |
 |:---|:---|
-| CTZ %temp | 00101010 |
-| CTZ %temp,%Rd | 010101010 10dddddd |
+| CTZ %Pd | 00101010 |
+| CTZ %Pd,%Rd | 010101010 10dddddd |
