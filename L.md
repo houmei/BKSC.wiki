@@ -99,10 +99,25 @@
 
 ## 単項論理演算命令
 
-### NOT
-
 ### POPC
+
+| assembly | code |
+|:---|:---|
+| POPC %temp | 00101000 |
+| POPC %temp,%Rd | 010101000 10dddddd |
+
 
 ### CLZ
 
+| assembly | code |
+|:---|:---|
+| CLZ %temp | 00101001 |
+| CLZ %temp,%Rd | 010101001 10dddddd |
+
 ### CTZ
+
+
+| assembly | code |
+|:---|:---|
+| CTZ %temp | 00101010 |
+| CTZ %temp,%Rd | 010101010 10dddddd |
