@@ -6,7 +6,7 @@
 |:---|:---|:---:|:---|
 | 0000 | ALL0 | 0 | All 0 |
 | 0001 | ALL1 | 1 | All 1 |
-| 0010 | SELA/THRU | A | Select A |
+| 0010 | SELA/NOP | A | Select A |
 | 0011 | NSELA/NOT | !A | not A |
 | 0100 | SELB | B | Select B |
 | 0101 | NSELB | !B | not B |
