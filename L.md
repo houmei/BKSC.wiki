@@ -32,16 +32,16 @@
 第１引数と第２引数の論理積  
 %Rd = %r1 and %r2  
 
-| assembly | code |
-|:---|:---|
-| AND %temp,const | 00101000 {11cccccc}+ |
-| AND %temp,%Ra | 00101000 10aaaaaa |
-| AND %Ra,const | 00101000 10aaaaaa {11cccccc}+ |
-| AND %Ra,%Rb | 00101000 10aaaaaa 10bbbbbb |
-| AND %temp,const,%Rd | 01011000 10dddddd {11cccccc}+ |
-| AND %temp,%Ra,%Rd | 01011000 10dddddd 10aaaaaa |
-| AND %Ra,const,%Rd | 01011000 10dddddd 10aaaaaa {11cccccc}+ |
-| AND %Ra,%Rb,%Rd | 01011000 10dddddd 10aaaaaa 10bbbbbb |
+| assembly | code | operation |
+|:---|:---|:--|
+| AND %temp,const | 00101000 {11cccccc}+ | %Rd = %temp and const |
+| AND %temp,%Ra | 00101000 10aaaaaa | %Rd = %temp and %Ra |
+| AND %Ra,const | 00101000 10aaaaaa {11cccccc}+ | %Rd = %Ra and const |
+| AND %Ra,%Rb | 00101000 10aaaaaa 10bbbbbb | %Rd = %Ra and %Rb |
+| AND %temp,const,%Rd | 01011000 10dddddd {11cccccc}+ | %Rd = %temp and const |
+| AND %temp,%Ra,%Rd | 01011000 10dddddd 10aaaaaa | %Rd = %temp and %Ra |
+| AND %Ra,const,%Rd | 01011000 10dddddd 10aaaaaa {11cccccc}+ | %Rd = %Ra and const |
+| AND %Ra,%Rb,%Rd | 01011000 10dddddd 10aaaaaa 10bbbbbb | %Rd = %Ra and %Rb |
 
 ### NAND
 
