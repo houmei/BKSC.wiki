@@ -104,7 +104,7 @@
 ### NXOR
 
 
-### SELA THRU NOP
+### SELA NOP
 
 
 ### NSELA NOT
