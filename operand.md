@@ -31,8 +31,10 @@
 | %Pd,%Ra | 10rrrrra | 二項演算 |
 | %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 |
 | %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 |
+| %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | 三項演算 %Ra×const+%Rb |
+| %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項演算  %Ra×%Rc+%Rb |
 
-
+※三項演算は数値演算命令のみ、%Raと%Rbの符号はオペコードによって変わる  
 
 ### アドレッシングモード
 
