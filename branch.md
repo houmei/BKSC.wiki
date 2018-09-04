@@ -13,23 +13,23 @@ J2 ::= 0100cond 10dddddd
     B.cond オペランドなし / 1命令スキップ
     B.cond C / 相対分岐C
     B.cond Ra / Raが示す番地へ分岐
-    B.cond Ra,Rb / Rb-Raの結果を判定し1命令スキップ
-    B.cond Ra,Rb,C / Rb-Raの結果を判定しCへ相対分岐
-    B.cond Ra,Rb,Rc / Rb-Raの結果を判定しRcが示す番地へ分岐
+    B.cond Ra,Rb / Ra-Rbの結果を判定し1命令スキップ
+    B.cond Ra,Rb,C / Ra-Rbの結果を判定しCへ相対分岐
+    B.cond Ra,Rb,Rc / Ra-Rbの結果を判定しRcが示す番地へ分岐
 
 ## サブルーチンコール　？２バイト命令不要か　検討
 
     J.cond Rn オペランドなし / 1命令スキップ ※PCの値をRnにセットする
     J.cond Rn C / 相対分岐C
     J.cond Rn Ra / Raが示す番地へ分岐
-    J.cond Rn Ra,Rb / Rb-Raの結果を判定し1命令スキップ
-    J.cond Rn Ra,Rb,C / Rb-Raの結果を判定しCへ相対分岐
-    J.cond Rn Ra,Rb,Rc / Rb-Raの結果を判定しRcが示す番地へ分岐
+    J.cond Rn Ra,Rb / Ra-Rbの結果を判定し1命令スキップ
+    J.cond Rn Ra,Rb,C / Ra-Rbの結果を判定しCへ相対分岐
+    J.cond Rn Ra,Rb,Rc / Ra-Rbの結果を判定しRcが示す番地へ分岐
 
 ## トラップ動作
 
     J.cond M,Ra / Mはトラップ番号のトラップハンドラ　条件によりトラップ発生
-    J.cond M,Ra,Rb / Mはトラップ番号のトラップハンドラ　Rb-Raの結果を判定しトラップ発生
+    J.cond M,Ra,Rb / Mはトラップ番号のトラップハンドラ　Ra-Rbの結果を判定しトラップ発生
 
 ## 実行結果
 
