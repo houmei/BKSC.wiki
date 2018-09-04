@@ -22,7 +22,17 @@
 | M,%Ra,%Rb | {11cccccc}+ 10rrrrra 10rrrrrb | トラップ Mはトラップ番号 %Ra-%Rbを判定し実行 |
 
 
-### 演算オペランド
+### 論理演算オペランド
+
+| operand | code | 意味 |
+|:--|:--|:--|
+| %Pd | なし | 単項演算 |
+| %Pd,const | {11cccccc}+ | 二項演算 %Pd⊗const |
+| %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Pa |
+| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Pa⊗const |
+| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Pa⊗%Pb |
+
+### 算術演算オペランド
 
 | operand | code | 意味 |
 |:--|:--|:--|
@@ -34,7 +44,7 @@
 | %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | 三項演算 %Ra×const+%Rb |
 | %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項演算  %Ra×%Rc+%Rb |
 
-※三項演算は数値演算命令のみ、%Raと%Rbの符号はオペコードによって変わる  
+※%Raと%Rbの符号はオペコードによって変わる  
 
 ### アドレッシングモード
 
