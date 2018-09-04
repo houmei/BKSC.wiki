@@ -27,10 +27,10 @@
 | operand | code | 意味 |
 |:--|:--|:--|
 | %Pd | なし | 単項演算 |
-| %Pd,const | {11cccccc}+ | 二項演算 |
-| %Pd,%Ra | 10rrrrra | 二項演算 |
-| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 |
-| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 |
+| %Pd,const | {11cccccc}+ | 二項演算 %Pd⊗const |
+| %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Pa |
+| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Pa⊗const |
+| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Pa⊗%Pb |
 | %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | 三項演算 %Ra×const+%Rb |
 | %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項演算  %Ra×%Rc+%Rb |
 
