@@ -41,10 +41,22 @@
 | %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Pa |
 | %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Pa⊗const |
 | %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Pa⊗%Pb |
-| %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | 三項演算 %Ra×const+%Rb |
-| %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項演算  %Ra×%Rc+%Rb |
+| %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | 三項演算 ±%Ra×const±%Rb |
+| %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項演算  ±%Ra×%Rc±%Rb |
 
 ※%Raと%Rbの符号はオペコードによって変わる  
+  (MUL/MULU/=+%Ra,DIV/DIVU=-%Ra,MUL/DIV=+%Rb,MULU/DIVU=-%Rb)  
+
+- 算術演算修飾子  
+M[3:0] 浮動小数点の丸めモード  
+
+### MIMD演算
+
+| operand | code | 意味 |
+|:--|:--|:--|
+| %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | %Ra⊗const,⊗=%Rb |
+| %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | %Ra⊗%Rc,⊗=%Rb |
+
 
 ### アドレッシングモード
 
