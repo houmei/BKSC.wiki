@@ -9,13 +9,14 @@
   レジスタ R ::= { 10_rrrrrr }+  
 
 ### 分岐オペランド
-/C/R/RR/RRC/RRR/MR/MRR  
+/C/R/RC/RR/RRC/RRR/MR/MRR  
 
 | operand | code | 意味 |
 |:--|:--|:--|
-| なし | なし | 1命令スキップ |
-| const | {11cccccc}+ | 相対分岐 |
-| %Ra | 10rrrrra | %Raが示す番地へ分岐 |
+| なし | なし | %Pdを判定し1命令スキップ |
+| const | {11cccccc}+ | %Pdを判定し相対分岐 |
+| %Ra | 10rrrrra | %Pdを判定し%Raが示す番地へ分岐 |
+| %Ra,const | 10rrrrra {11cccccc}+ | %Ra-0を判定し相対分岐 |
 | %Ra,%Rb | 10rrrrra 10rrrrrb | %Ra-%Rbを判定し1命令スキップ |
 | %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | %Ra-%Rbを判定し相対分岐 |
 | %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | %Ra-%Rbを判定し%Rcが示す番地へ分岐 |
