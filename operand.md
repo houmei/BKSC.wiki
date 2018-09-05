@@ -10,6 +10,7 @@
 
 ### 分岐オペランド
 /C/R/RR/RRC/RRR/MR/MRR  
+
 | operand | code | 意味 |
 |:--|:--|:--|
 | なし | なし | 1命令スキップ |
@@ -24,6 +25,7 @@
 
 ### 論理演算オペランド
 /C/R/RC/RR  
+
 | operand | code | 意味 |
 |:--|:--|:--|
 | %Pd | なし | 単項演算 |
@@ -34,6 +36,7 @@
 
 ### 算術演算オペランド
 /C/R/RC/RR/RCR/RRR  
+
 | operand | code | 意味 |
 |:--|:--|:--|
 | %Pd | なし | 単項演算 |
@@ -52,6 +55,7 @@ M[3:0] 浮動小数点の丸めモード
 
 ### MIMD演算
 RCR/RRR  
+
 | operand | code | 意味 |
 |:--|:--|:--|
 | %Ra,const,%Rb | 10rrrrra {11cccccc}+ 10rrrrrb | %Ra⊗const,⊗=%Rb |
@@ -60,6 +64,7 @@ RCR/RRR
 
 ### アドレッシングモード
 /C/R/RC/RR  
+
 | operand | code | 意味 |
 |:--|:--|:--|
 | なし | なし | バリア命令など |
@@ -67,5 +72,4 @@ RCR/RRR
 | [%Ra] | 10rrrrra | レジスタ指定アドレス |
 | [%Ra+const] | 10rrrrra {11cccccc}+ | レジスタ＋オフセット |
 | [%Ra+%Rb] | 10rrrrra 10rrrrrb | レジスタ＋レジスタ |
-
 
