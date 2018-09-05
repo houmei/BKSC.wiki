@@ -23,6 +23,8 @@
 | M,%Ra | {11cccccc}+ 10rrrrra | トラップ Mはトラップ番号 %Raは無視 |
 | M,%Ra,%Rb | {11cccccc}+ 10rrrrra 10rrrrrb | トラップ Mはトラップ番号 %Ra-%Rbを判定し実行 |
 
+- 修飾子  
+M[4:0] トラップ番号  
 
 ### 論理演算オペランド
 /C/R/RC/RR  
@@ -61,6 +63,8 @@ RCR/RRR
 | %Ra,const,%Rb | 10rrrrra {11cccccc}+ 10rrrrrb | %Ra⊗const,⊗=%Rb |
 | %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | %Ra⊗%Rb,⊗=%Rc |
 
+- 算術演算修飾子  
+M[3:0] 浮動小数点の丸めモード  
 
 ### アドレッシングモード
 /C/R/RC/RR  
