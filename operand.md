@@ -77,3 +77,7 @@ M[3:0] 浮動小数点の丸めモード
 | [%Ra+const] | 10rrrrra {11cccccc}+ | レジスタ＋オフセット |
 | [%Ra+%Rb] | 10rrrrra 10rrrrrb | レジスタ＋レジスタ |
 
+- 修飾子  
+M=0 Effective Address下位でエンディアン指定  
+M≠0 即値エンディアン指定  
+
