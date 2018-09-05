@@ -48,8 +48,7 @@
 | %Ra,const,%Rb | 10rrrrra {11cccccc}+ 10rrrrrb | 三項積和演算 ±%Ra×const±%Rb |
 | %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項積和演算  ±%Ra×%Rb±%Rc |
 
-※%Raと%Rbの符号はオペコードによって変わる  
-  (MUL/MULU/=+%Ra,DIV/DIVU=-%Ra,MUL/DIV=+%Rb,MULU/DIVU=-%Rb)  
+※%Raと%Rbの符号、乗算の符号付き/符号なしはオペコードによって変わる  
 
 - 算術演算修飾子  
 M[3:0] 浮動小数点の丸めモード  
