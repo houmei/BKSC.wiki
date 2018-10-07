@@ -1,16 +1,20 @@
 # Special Registers
 
+## レジスタのサイズ
+- MAX_REGISTER_WIDTH_S  
+- MAX_REGISTER_WIDTH_U  
+
 ## 汎用レジスタの本数
 - MAX_GENERAL_REGISTERS_S  
 - MAX_GENERAL_REGISTERS_U  
 
-## 汎用レジスタのサイズ
-- MAX_REGISTER_WIDTH_S  
-- MAX_REGISTER_WIDTH_U  
-
 ## 汎用レジスタのレーン数
 - MAX_LANE_S  
 - MAX_LANE_U  
+
+## コード領域の指定
+- CODE_BEGIN_U
+- CODE_END_U
 
 ## 外部割り込み
 - NUMBER_OF_INTERRUPTS_S  
