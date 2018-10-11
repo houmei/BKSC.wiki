@@ -12,6 +12,10 @@
 - MAX_LANE_S  
 - MAX_LANE_U  
 
+## 乗算命令が扱えるレジスタサイズ
+- MAX_MULTIPLY_WIDTH_S  
+- MAX_MULTIPLY_WIDTH_U  
+
 ## コード領域の指定
 - CODE_BEGIN_U
 - CODE_END_U
