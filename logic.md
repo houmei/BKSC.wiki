@@ -1,26 +1,5 @@
 # Logic
 
-## 二項論理演算
-
-|code|mnemonic|機能|意味|
-|:---|:---|:---:|:---|
-| 0000 | ALL0 | 0 | All 0 |
-| 0001 | ALL1 | 1 | All 1 |
-| 0010 | SELA/NOP | A | Select A |
-| 0011 | NSELA/NOT | !A | not A |
-| 0100 | SELB | B | Select B |
-| 0101 | NSELB | !B | not B |
-| 0110 | XOR | A xor B | XOR |
-| 0111 | NXOR | !(A xor B) | NXOR |
-| 1000 | AND | A and B | AND |
-| 1001 | NAND | !(A and B) | NAND |
-| 1010 | ANDN | !A and B | AND |
-| 1011 | NANDN | !(!A and B)  | NAND |
-| 1100 | OR | A or B | OR | 
-| 1101 | NOR | !(A or B) | NOR |
-| 1110 | ORN | !A or B | OR |
-| 1111 | NORN | !(!A or B) | NOR |
-
 ## 単項論理演算
 ※ パターン'1xxx'は数値の結果を返す  
 
@@ -42,6 +21,27 @@
 | 1101 | - | - | - |
 | 1110 | - | - | - |
 | 1111 | - | - | - |
+
+## 二項論理演算
+
+|code|mnemonic|機能|意味|
+|:---|:---|:---:|:---|
+| 0000 | ALL0 | 0 | ※オペランド無視 |
+| 0001 | ALL1 | 1 | ※オペランド無視 |
+| 0010 | SELA/NOP | A | ※オペランド無視 |
+| 0011 | NSELA/NOT | !A | ※オペランド無視 |
+| 0100 | SELB | B | Select B |
+| 0101 | NSELB | !B | not B |
+| 0110 | XOR | A xor B | XOR |
+| 0111 | NXOR | !(A xor B) | NXOR |
+| 1000 | AND | A and B | AND |
+| 1001 | NAND | !(A and B) | NAND |
+| 1010 | ANDN | !A and B | AND |
+| 1011 | NANDN | !(!A and B)  | NAND |
+| 1100 | OR | A or B | OR | 
+| 1101 | NOR | !(A or B) | NOR |
+| 1110 | ORN | !A or B | OR |
+| 1111 | NORN | !(!A or B) | NOR |
 
 ***
 
