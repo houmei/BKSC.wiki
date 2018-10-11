@@ -45,5 +45,7 @@
 
 ***
 
-補足
+補足  
+REV,1bit ROTATE/SHIFT ?
 
+https://keisanki.at.webry.info/201701/article_1.html
