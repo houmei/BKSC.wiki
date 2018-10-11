@@ -28,8 +28,8 @@
 |:---|:---|:---:|:---|
 | 0000 | ALL0 | 0 | ※オペランド無視 |
 | 0001 | ALL1 | 1 | ※オペランド無視 |
-| 0010 | SELA/NOP | A | ※オペランド無視 |
-| 0011 | NSELA/NOT | !A | ※オペランド無視 |
+| 0010 | SELA | A | ※オペランド無視 |
+| 0011 | NSELA | !A | ※オペランド無視 |
 | 0100 | SELB | B | Select B |
 | 0101 | NSELB | !B | not B |
 | 0110 | XOR | A xor B | XOR |
@@ -46,6 +46,7 @@
 ***
 
 補足  
-REV,1bit ROTATE/SHIFT ?
+単項 REV,1bit ROTATE/SHIFT ?  
+二項 シフト操作 ?  
 
 https://keisanki.at.webry.info/201701/article_1.html
