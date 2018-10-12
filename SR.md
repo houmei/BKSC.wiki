@@ -17,9 +17,17 @@ _Uで名前が終わる特殊レジスタはユーザモードで参照される
 - MAX_LANE_S  
 - MAX_LANE_U  
 
-## 乗算命令が扱えるレジスタサイズ
+## 整数乗算命令が扱えるレジスタサイズ
 - MAX_MULTIPLY_WIDTH_S  
 - MAX_MULTIPLY_WIDTH_U  
+
+## サポートする浮動小数点の精度
+- MAX_FLOATING_PRECISION_S  
+- MAX_FLOATING_PRECISION_U  
+
+## サポートする十進浮動小数点の精度
+- MAX_DECIMAL_FLOATING_PRECISION_S  
+- MAX_DECIMAL_FLOATING_PRECISION_U  
 
 ## コード領域の指定
 - CODE_BEGIN_U
