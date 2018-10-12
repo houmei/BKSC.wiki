@@ -29,11 +29,14 @@ _Uで名前が終わる特殊レジスタはユーザモードで参照される
 - MAX_DECIMAL_FLOATING_PRECISION_S  
 - MAX_DECIMAL_FLOATING_PRECISION_U  
 
-## コード領域の指定
-- CODE_BEGIN_U
-- CODE_END_U
+## トラップベクタ
+- TRAP_VECTOR_ADDRESS
 
 ## 外部割り込み
 - NUMBER_OF_INTERRUPTS_S  
 - INTERRUPT_MASK_S  
+
+## コード領域の指定
+- CODE_BEGIN_U
+- CODE_END_U
 
