@@ -36,6 +36,9 @@ _Uで名前が終わる特殊レジスタはユーザモードで参照される
 - NUMBER_OF_INTERRUPTS_S  
 - INTERRUPT_MASK_S  
 
+## メモリオーダリング
+- MEMORY_ORDERING
+
 ## コード領域の指定
 - CODE_BEGIN_U
 - CODE_END_U
