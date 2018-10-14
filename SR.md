@@ -17,6 +17,9 @@ _Uで名前が終わる特殊レジスタはユーザモードで参照される
 - MAX_LANE_S  
 - MAX_LANE_U  
 
+## アトミック操作のメモリアクセス保証幅
+- MAX_ATOMIC_LOADSTORE_WIDTH
+
 ## 整数乗算命令が扱えるレジスタサイズ
 - MAX_MULTIPLY_WIDTH_S  
 - MAX_MULTIPLY_WIDTH_U  
