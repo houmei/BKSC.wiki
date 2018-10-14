@@ -27,7 +27,7 @@
 
 　2バイト命令 CO2 ::= { M2 | S2 | B2 | V2 | R2 }  
 
-    M2 ::= 01111_01S 1awwwwww  
+    M2 ::= 01111_01S 1Awwwwww  
     S2 ::= 01111_100 1xxxxxxx  
     B2 ::= 01111_101 1xxxxxxx  
     V2 ::= 01111_110 1xxxxxxx  
