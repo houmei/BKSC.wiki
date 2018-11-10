@@ -5,7 +5,7 @@
 オペランド OP ::= { C | [M] R [C] }  
 
   即値 C ::= { 11_cccccc }+  
-  修飾子 M ::= { 11_cccccc }+  
+  修飾子 M ::= { 11_mmmmmm }+  
   レジスタ R ::= { 10_rrrrrr }+  
 
 OPJ [分岐オペランド](operand#分岐オペランド)   
