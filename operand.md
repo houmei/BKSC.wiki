@@ -9,45 +9,44 @@
   レジスタ R ::= { 10_rrrrrr }+  
 
 OPJ [分岐オペランド](operand#分岐オペランド)   
-OPL 論理演算オペランド  
-OPA 算術演算オペランド  
-OPM アドレッシングモード  
+OPL [論理演算オペランド](operand#論理演算オペランド)  
+OPA [算術演算オペランド](operand#算術演算オペランド)  
+OPM [アドレッシングモード](operand#アドレッシングモード)  
 
 
 ***
 
 
 ### 分岐オペランド
-/C/R/RC/RR/RRC/RRR/MR/MRR  
+/null/C/R/RC/MR  
 
 | operand | code | 意味 |
 |:--|:--|:--|
 | なし | なし | %Pdを判定し1命令スキップ |
 | const | {11cccccc}+ | %Pdを判定し相対分岐 |
-| %Ra | 10rrrrra | %Pdを判定し%Raが示す番地へ分岐 |
-| %Ra,const | 10rrrrra {11cccccc}+ | %Ra-0を判定し相対分岐 |
-| %Ra,%Rb | 10rrrrra 10rrrrrb | %Ra-%Rbを判定し1命令スキップ |
-| %Ra,%Rb,const | 10rrrrra 10rrrrrb {11cccccc}+ | %Ra-%Rbを判定し相対分岐 |
-| %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | %Ra-%Rbを判定し%Rcが示す番地へ分岐 |
-| M,%Ra | {11cccccc}+ 10rrrrra | トラップ Mはトラップ番号 %Raは無視 |
-| M,%Ra,%Rb | {11cccccc}+ 10rrrrra 10rrrrrb | トラップ Mはトラップ番号 %Ra-%Rbを判定し実行 |
+| %Ra | 10aaaaaaa | %Pdを判定し%Raが示す番地へ分岐 |
+| M,%Ra | {11mmmmmm}+ 10aaaaaa | トラップ Mはトラップ番号 %Raは無視 |
 
 - 修飾子  
-M[4:0] トラップ番号  
+mmmmmm[4:0] トラップ番号  
 
 ### 論理演算オペランド
-/C/R/RC/RR  
+/null//C/R/RC/RR  
 
 | operand | code | 意味 |
 |:--|:--|:--|
 | %Pd | なし | 単項演算 |
 | %Pd,const | {11cccccc}+ | 二項演算 %Pd⊗const |
-| %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Pa |
-| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Pa⊗const |
-| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Pa⊗%Pb |
+| %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Ra |
+| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Ra⊗const |
+| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Ra⊗%Rb |
+
+- 修飾子  
+なし  
+
 
 ### 算術演算オペランド
-/C/R/RC/RR/RCR/RRR  
+/null/C/R/RC/RR  
 
 | operand | code | 意味 |
 |:--|:--|:--|
@@ -56,13 +55,11 @@ M[4:0] トラップ番号
 | %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Pa |
 | %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Pa⊗const |
 | %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Pa⊗%Pb |
-| %Ra,const,%Rb | 10rrrrra {11cccccc}+ 10rrrrrb | 三項積和演算 ±%Ra×const±%Rb |
-| %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | 三項積和演算  ±%Ra×%Rb±%Rc |
 
 ※%Raと%Rbの符号、乗算の符号付き/符号なしはオペコードによって変わる  
 
-- 算術演算修飾子  
-M[3:0] 浮動小数点の丸めモード  
+- 修飾子  
+なし  
 
 ### MIMD演算
 RCR/RRR  
@@ -72,21 +69,21 @@ RCR/RRR
 | %Ra,const,%Rb | 10rrrrra {11cccccc}+ 10rrrrrb | %Ra⊗const,⊗=%Rb |
 | %Ra,%Rb,%Rc | 10rrrrra 10rrrrrb 10rrrrrc | %Ra⊗%Rb,⊗=%Rc |
 
-- 算術演算修飾子  
-M[3:0] 浮動小数点の丸めモード  
+- 修飾子  
+なし  
 
 ### アドレッシングモード
-/C/R/RC/RR  
+/null/C/R/RC/RR  
 
 | operand | code | 意味 |
 |:--|:--|:--|
 | なし | なし | バリア命令など |
-| [const] | {11cccccc}+ | 絶対アドレス |
-| [%Ra] | 10rrrrra | レジスタ指定アドレス |
-| [%Ra+const] | 10rrrrra {11cccccc}+ | レジスタ＋オフセット |
-| [%Ra+%Rb] | 10rrrrra 10rrrrrb | レジスタ＋レジスタ |
+| [const] | [M] {11cccccc}+ | 絶対アドレス |
+| [%Ra] | [M] 10rrrrra | %Raレジスタ指定アドレス |
+| [%Ra+const] | [M] 10rrrrra {11cccccc}+ | レジスタ%Ra＋オフセット |
+| [%Ra+%Rb] | [M] 10rrrrra 10rrrrrb | レジスタ%Ra＋レジスタ%Rb |
 
 - 修飾子  
 M=0 Effective Address下位でエンディアン指定  
-M≠0 即値エンディアン指定  
+M≠0 即値エンディアン指定  最下位bitから1,2,4,...バイト単位で入れ替える  
 
