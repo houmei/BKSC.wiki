@@ -91,4 +91,4 @@ RCR/RRR
 - 修飾子  
 M=0 Effective Address下位でエンディアン指定  
 M≠0 即値エンディアン指定  最下位bitから1,2,4,...バイト単位で入れ替える  
-
+M指定なし　Effective Addressのアライメントチェックを行う
