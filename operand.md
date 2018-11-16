@@ -76,7 +76,7 @@ RCR/RRR
 なし  
 
 ### アドレッシングモード
-/null/C/R/RC/RR  
+/null/C/R/RC/RR/RRC/RRR  
 
 | operand | code | 意味 |
 |:--|:--|:--|
