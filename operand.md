@@ -85,8 +85,8 @@ RCR/RRR
 | [%Ra] | [M] 10rrrrra | %Raレジスタ指定アドレス |
 | [%Ra+const] | [M] 10rrrrra {11cccccc}+ | レジスタ%Ra＋オフセット |
 | [%Ra+%Rb] | [M] 10rrrrra 10rrrrrb | レジスタ%Ra＋レジスタ%Rb |
-| [%Ra+const],ASI | [M] 10rrrrra 10rrrASI {11cccccc}+ | ASI空間 レジスタ%Ra＋オフセット |
-| [%Ra+%Rb],ASI | [M] 10rrrrra 10rrrrrb 10rrrASI | ASI空間 レジスタ%Ra＋レジスタ%Rb |
+| #asi,[%Ra+const] | [M] 10rrrrra 10rrrASI {11cccccc}+ | ASI空間 レジスタ%Ra＋オフセット |
+| #asi,[%Ra+%Rb] | [M] 10rrrrra 10rrrrrb 10rrrASI | ASI空間 レジスタ%Ra＋レジスタ%Rb |
 
 - 修飾子  
 M=0 Effective Address下位でエンディアン指定  
