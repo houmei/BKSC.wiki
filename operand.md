@@ -55,9 +55,9 @@ mmmmmm[4:0] トラップ番号
 |:--|:--|:--|
 | %Pd | なし | 単項演算 |
 | %Pd,const | {11cccccc}+ | 二項演算 %Pd⊗const |
-| %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Pa |
-| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Pa⊗const |
-| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Pa⊗%Pb |
+| %Pd,%Ra | 10rrrrra | 二項演算 %Pd⊗%Ra |
+| %Ra,const | 10rrrrra {11cccccc}+ | 二項演算 %Ra⊗const |
+| %Ra,%Rb | 10rrrrra 10rrrrrb | 二項演算 %Ra⊗%Rb |
 
 ※%Raと%Rbの符号、乗算の符号付き/符号なしはオペコードによって変わる  
 
