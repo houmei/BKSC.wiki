@@ -13,7 +13,7 @@ OPL [論理演算オペランド](operand#論理演算オペランド)
 OPA [算術演算オペランド](operand#算術演算オペランド)  
 OPM [アドレッシングモード](operand#アドレッシングモード)  
 OPD [汎用レジスタ書き込み](operand#汎用レジスタ書き込み)  
-OPN 特殊N  
+OPN [レジスタ属性](operand#レジスタ属性)  
 
 
 ***
@@ -103,3 +103,17 @@ M指定なし　Effective Addressのアライメントチェックを行う
 - 修飾子  
 m[0] パーシャルライト %Raのサイズが%Pdよりも大きい場合、%Raの下位バイトから%Pdのサイズ分を%Pdの値で置き換える。  
 m[3:1] 浮動小数点を保存するときの丸めモード    
+
+### レジスタ属性
+/null/R/RR/RRR  
+
+
+| operand | code | 意味 |
+|:--|:--|:--|
+| なし | なし | サイズ/型/レーン　クリア |
+| #Size | 10ssssss | サイズ指定 |
+| #Size,#Type | 10ssssss 10tttttt | サイズ指定　型指定 |
+| #Size,#Type,#Lane | 10ssssss 10tttttt 10llllll | サイズ指定　型指定 レーン指定 |
+
+- 修飾子  
+なし
