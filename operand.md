@@ -99,5 +99,5 @@ M指定なし　Effective Addressのアライメントチェックを行う
 | operand | code | 意味 |
 |:--|:--|:--|
 | %Ra | [M] 10rrrrra | %Pdを%Raに書き込み |
-| %Ra,%Rb | [M] 10rrrrra 10rrrrrb | %Pdを%Raに、%Peを%Raに書き込み |
+| %Ra,%Rb | [M] 10rrrrra 10rrrrrb | %Pdを%Raに、%Peを%Rbに書き込み |
 
