@@ -12,7 +12,7 @@ OPJ [分岐オペランド](operand#分岐オペランド)
 OPL [論理演算オペランド](operand#論理演算オペランド)  
 OPA [算術演算オペランド](operand#算術演算オペランド)  
 OPM [アドレッシングモード](operand#アドレッシングモード)  
-OPD 特殊D  
+OPD [汎用レジスタ書き込み](operand#汎用レジスタ書き込み)  
 OPN 特殊N  
 
 
@@ -92,3 +92,12 @@ RCR/RRR
 M=0 Effective Address下位でエンディアン指定  
 M≠0 即値エンディアン指定  最下位bitから1,2,4,...バイト単位で入れ替える  
 M指定なし　Effective Addressのアライメントチェックを行う
+
+### 汎用レジスタ書き込み
+/R/RR  
+
+| operand | code | 意味 |
+|:--|:--|:--|
+| %Ra | [M] 10rrrrra | %Pdを%Raに書き込み |
+| %Ra,%Rb | [M] 10rrrrra 10rrrrrb | %Pdを%Raに、%Peを%Raに書き込み |
+
