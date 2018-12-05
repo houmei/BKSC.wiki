@@ -27,11 +27,10 @@ OPN 特殊N
 | なし | なし | %Pdを判定し1命令スキップ |
 | const | {11cccccc}+ | %Pdを判定し相対分岐 |
 | %Ra | 10aaaaaaa | %Pdを判定し%Raが示す番地へ分岐 |
-| M,%Ra | {11mmmmmm}+ 10aaaaaa | トラップ Mはトラップ番号 %Raは無視 |
+| M,%Ra | 10aaaaaa {11cccccc}+ | トラップ Cはトラップ番号 %Raは無視 |
 
 - 修飾子  
-mmmmmm トラップ番号  
-？？RC形式にする？  
+なし  
 
 ### 論理演算オペランド
 /null//C/R/RC/RR  
