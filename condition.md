@@ -29,20 +29,20 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 |:---|:---|:---:|:---|
 |0000 | N | 0 | Never |
 |0001 | A | 1 |Always | 
-|0010 | E | Z | Equal |
-|0011 | NE | !Z | Not Equal |
-|0100 | NEG | N | Negative |
-|0101 | POS | !N | Positive |
-|0110 | VS | V | Overflow Set |
-|0111 | VC | !V | Overflow Clear |
+|0010 | LEU | C or Z | Less or Equal Unsigned |
+|0011 | GTU | !(C or Z) | Greater Than Unsigned |
+|0100 | LT | N xor V | Less Than |
+|0101 | GE | !(N xor V) | Greater or Equal |
+|0110 | LE | Z or (N xor V) | Less or Equal |
+|0111 | GT | !(Z or (N xor V)) | Greater Than |
 |1000 | CS / LTU | C | Carry Set / Less Than Unsigned |
 |1001 | CC / GEU | !C | Carry Clear / Greater or Equal Unsigned |
-|1010 | LEU | C or Z | Less or Equal Unsigned |
-|1011 | GTU | !(C or Z) | Greater Than Unsigned |
-|1100 | LT | N xor V | Less Than |
-|1101 | GE | !(N xor V) | Greater or Equal |
-|1110 | LE | Z or (N xor V) | Less or Equal |
-|1111 | GT | !(Z or (N xor V)) | Greater Than |
+|1010 | VS | V | Overflow Set |
+|1011 | VC | !V | Overflow Clear |
+|1100 | NEG | N | Negative |
+|1101 | POS | !N | Positive |
+|1110 | E | Z | Equal |
+|1111 | NE | !Z | Not Equal |
 
 ### 論理演算
 
