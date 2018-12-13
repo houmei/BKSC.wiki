@@ -89,14 +89,14 @@ U Unordered
 |0011 | FNE | L or G | Floating Not Equal |
 |0100 | FGE | E or G | Floating Greater or Equal |
 |0101 | FLE | E or L | Floating Less or Equal |
-|0110 | FU | U | Floating Unordered |
-|0111 | FO | !U | Floating Ordered |
+|0110 | FNEG | | Floating Negative |
+|0111 | FPOS | | Floating Positive |
 |1000 | FGT | G | Floating Greater Than |
 |1001 | -FNGT | G | Reserved |
 |1010 | FLT | L | Floating Less Than |
 |1011 | -FLT | L | Reserved |
-|1100 | FNEG | | Floating Negative |
-|1101 | FPOS | | Floating Positive |
+|1100 | FU | U | Floating Unordered |
+|1101 | FO | !U | Floating Ordered |
 |1110 | FEQ | E | Floating Equal |
 |1111 | -FNEQ | !E | Reserved |
 
