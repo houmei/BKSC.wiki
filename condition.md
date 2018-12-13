@@ -2,6 +2,9 @@
 
 ## 分岐条件
 
+- 分岐条件のフラグは、演算結果のRfとして与えられる  
+- 分岐条件は 論理演算/整数演算/浮動小数点演算/メモリ操作 に分けられる  
+
 ### 整数演算
 
  レジスタRaからレジスタRbを引いた結果を以下のフラグで表す。  
@@ -47,7 +50,7 @@ C ... 演算結果が符号なしの加算でキャリー発生/符号なし減�
 ### 論理演算
 
 　論理演算の比較結果は整数演算に準じる。数値の大小比較は行わない。  
-
+　数値演算条件のサブセット  
 
 |code|mnemonic|flag|意味|
 |:---|:---|:---:|:---|
@@ -82,20 +85,20 @@ U Unordered
 |:---|:---|:---:|:---|
 |0000 | N | 0 | Never |
 |0001 | A | 1 | Always | 
-|0010 | FEQ | E | Floating Equal |
+|0010 | FERR | | Floating Error Occured |
 |0011 | FNE | L or G | Floating Not Equal |
-|0100 | FNEG | | Floating Negative |
-|0101 | FPOS | | Floating Positive |
+|0100 | FGE | E or G | Floating Greater or Equal |
+|0101 | FLE | E or L | Floating Less or Equal |
 |0110 | FU | U | Floating Unordered |
 |0111 | FO | !U | Floating Ordered |
-|1000 | FERR | | Floating Error Occured |
-|1001 | - | | Reserved |
-|1010 | - | | Reserved |
-|1011 | - | | Reserved |
-|1100 | FLT | L | Floating Less Than |
-|1101 | FGE | E or G | Floating Greater or Equal |
-|1110 | FLE | E or L | Floating Less or Equal |
-|1111 | FGT | G | Floating Greater Than |
+|1000 | FGT | G | Floating Greater Than |
+|1001 | -FNGT | G | Reserved |
+|1010 | FLT | L | Floating Less Than |
+|1011 | -FLT | L | Reserved |
+|1100 | FNEG | | Floating Negative |
+|1101 | FPOS | | Floating Positive |
+|1110 | FEQ | E | Floating Equal |
+|1111 | -FNEQ | !E | Floating Not Equal |
 
 
 
