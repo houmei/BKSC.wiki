@@ -114,10 +114,10 @@ U Unordered
 |0111 | - | - | Reserved |
 |1000 | M | M | On Main Storage |  
 |1001 | NM | !M | On Cache |  
-|1010 | I | I | On Internal Chache |  
-|1011 | NI | !I | On External Chache |  
+|1010 | U | U | On Unified Chache |  
+|1011 | NU | !U | Not On Unified Chache |  
 |1100 | I | I | On Internal Chache |  
-|1101 | NI | !I | On External Chache |  
+|1101 | NI | !I | Not On Internal Chache |  
 |1110 | C | C | Cachable Space |  
 |1111 | NC | !C | NonCachable Space |  
 
