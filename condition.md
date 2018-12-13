@@ -98,9 +98,28 @@ U Unordered
 |1100 | FNEG | | Floating Negative |
 |1101 | FPOS | | Floating Positive |
 |1110 | FEQ | E | Floating Equal |
-|1111 | -FNEQ | !E | Floating Not Equal |
+|1111 | -FNEQ | !E | Reserved |
 
+### メモリ操作
 
+|code|mnemonic|flag|意味|
+|:---|:---|:---:|:---|
+|0000 | N | 0 | Never |
+|0001 | A | 1 | Always | 
+|0010 | - | - | Reserved |
+|0011 | - | - | Reserved |
+|0100 | - | - | Reserved |
+|0101 | - | - | Reserved |
+|0110 | - | - | Reserved |
+|0111 | - | - | Reserved |
+|1000 | M | M | On Main Storage |  
+|1001 | NM | !M | On Cache |  
+|1010 | I | I | On Internal Chache |  
+|1011 | NI | !I | On External Chache |  
+|1100 | I | I | On Internal Chache |  
+|1101 | NI | !I | On External Chache |  
+|1110 | C | C | Cachable Space |  
+|1111 | NC | !C | NonCachable Space |  
 
 ***
 
