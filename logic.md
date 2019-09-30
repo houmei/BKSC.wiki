@@ -30,8 +30,8 @@
 | 0001 | - | - | - |
 | 0010 | - | - | - |
 | 0011 | - | - | - |
-| 0100 | SELB | B | Select B |
-| 0101 | NSELB | !B | not B |
+| 0100 | - | - | - |
+| 0101 | - | - | - |
 | 0110 | XOR | A xor B | XOR |
 | 0111 | NXOR | !(A xor B) | NXOR |
 | 1000 | AND | A and B | AND |
@@ -49,8 +49,8 @@
 |:---|:---|:---:|:---|
 | 0000 | ALL0 | 0 | ※オペランド無視 |
 | 0001 | ALL1 | 1 | ※オペランド無視 |
-| 0010 | SELA | A | ※オペランド無視 |
-| 0011 | NSELA | !A | ※オペランド無視 |
+| 0010 | SELA | A | Select A |
+| 0011 | NSELA | !A | not A |
 | 0100 | SELB | B | Select B |
 | 0101 | NSELB | !B | not B |
 | 0110 | XOR | A xor B | XOR |
